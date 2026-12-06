@@ -35,7 +35,8 @@ workflows:
           RC=$?
           echo "=== ERRORS ==="
           grep -E "error:|failed \(" /tmp/simtest.log | sed 's#/Users/builder/clone/##' | sort -u | head -400
-          grep -E "Executed [0-9]+ tests" /tmp/simtest.log | tail -2
+          echo "=== TEST SUMMARY ==="
+          grep -E "Test Suite '.*' (passed|failed)|Executed [0-9]+ tests|skipped" /tmp/simtest.log | sed 's#/Users/builder/clone/##' | head -60
           exit $RC
       - name: Build for iPhone without code signing
         script: |
