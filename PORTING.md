@@ -1,6 +1,6 @@
 # KL Debt Payoff iOS port: progress log
 
-Source of truth: Android KL Debt Payoff 1.1.3 (versionCode 5), repo poleman16ft-dev/KLDebtPayoff.
+Source of truth: Android KL Debt Payoff 1.1.4 (versionCode 6), repo poleman16ft-dev/KLDebtPayoff.
 iOS repo: KLDebtPayoff-iOS (separate). Same version numbers; every change is made in both.
 
 ## Mapping

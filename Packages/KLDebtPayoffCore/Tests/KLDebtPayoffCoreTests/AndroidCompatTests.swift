@@ -4,8 +4,8 @@ import XCTest
 /// iOS-side checks: dates, text formatting, Android JSON compatibility, prefs keys, store behaviour.
 final class AndroidCompatTests: XCTestCase {
     func testVersionMatchesAndroid() {
-        XCTAssertEqual(AppInfo.version, "1.1.3")
-        XCTAssertEqual(AppInfo.versionCode, 5)
+        XCTAssertEqual(AppInfo.version, "1.1.4")
+        XCTAssertEqual(AppInfo.versionCode, 6)
     }
 
     func testLocalDateMath() {
