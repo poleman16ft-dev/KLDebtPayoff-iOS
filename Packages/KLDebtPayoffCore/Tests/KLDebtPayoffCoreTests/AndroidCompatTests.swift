@@ -5,7 +5,7 @@ import XCTest
 final class AndroidCompatTests: XCTestCase {
     func testVersionMatchesAndroid() {
         XCTAssertEqual(AppInfo.version, "1.1.5")
-        XCTAssertEqual(AppInfo.versionCode, 6)
+        XCTAssertEqual(AppInfo.versionCode, 7)
     }
 
     func testLocalDateMath() {
