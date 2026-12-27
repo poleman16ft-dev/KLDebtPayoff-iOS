@@ -10,7 +10,7 @@ workflows:
       groups:
         - notify
       vars:
-        APP_VERSION: "1.1.4"
+        APP_VERSION: "1.1.5"
     triggering:
       events: [push]
       branch_patterns:
