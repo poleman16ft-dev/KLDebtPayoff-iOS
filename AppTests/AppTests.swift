@@ -17,7 +17,7 @@ final class AppTests: XCTestCase {
 
     func testVersionMatchesAndroid() {
         XCTAssertEqual(AppInfo.version, "1.1.5")
-        XCTAssertEqual(AppInfo.versionCode, 6)
+        XCTAssertEqual(AppInfo.versionCode, 7)
         XCTAssertEqual(Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String, "1.1.5")
         XCTAssertEqual(Bundle.main.infoDictionary?["CFBundleVersion"] as? String, "7")
         XCTAssertEqual(Bundle.main.bundleIdentifier, "com.klventures.debtpayoff")
